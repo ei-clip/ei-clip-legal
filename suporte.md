@@ -19,7 +19,7 @@ Se a Apple aprovou a compra, mas o Ei Clip continua pedindo para você escolher 
 1. **Restaure as compras.** Abra o Ei Clip, toque em Restaurar compras e conclua o login da Apple, se ele pedir.
 2. **Abra o app de novo.** Feche o Ei Clip por completo e abra outra vez, com o iPhone conectado à internet.
 3. **Fale conosco.** Se continuar igual, envie um feedback pelo próprio app ou escreva para eiclip.suporte@gmail.com.
-4. **Se preferir não esperar**, peça o reembolso à Apple em [reportaproblem.apple.com](https://reportaproblem.apple.com). Se a Apple aprovar, o valor da compra é devolvido e você não perde nada.
+4. **Se preferir não esperar**, peça o reembolso à Apple em [reportaproblem.apple.com](https://reportaproblem.apple.com). Se a Apple aprovar, o valor da compra é devolvido pela própria Apple.
 
 ## Como escrever para nós
 
