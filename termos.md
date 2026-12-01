@@ -6,7 +6,7 @@ permalink: /termos/
 
 # Termos de Uso do Ei Clip
 
-**Vigência:** a partir do lançamento do aplicativo na App Store (data a confirmar).
+**Vigência:** a partir de 1º de dezembro de 2026, data do lançamento do aplicativo na App Store.
 
 ## 1. Quem somos e o aceite
 O Ei Clip é um aplicativo para iPhone, desenvolvido e publicado por **Kenidy Wiquerson Pereira dos Santos**, pessoa física. Ao usar o app, você aceita estes Termos. Eles complementam o contrato padrão da Apple (EULA) e a [Política de Privacidade](../privacidade/).

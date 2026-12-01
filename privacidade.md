@@ -6,7 +6,7 @@ permalink: /privacidade/
 
 # Política de Privacidade do Ei Clip
 
-**Vigência:** a partir do lançamento do aplicativo na App Store (data a confirmar).
+**Vigência:** a partir de 1º de dezembro de 2026, data do lançamento do aplicativo na App Store.
 
 ## 1. Quem é o responsável
 
