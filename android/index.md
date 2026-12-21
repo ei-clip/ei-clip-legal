@@ -6,7 +6,7 @@ permalink: /android/
 
 # Ei Clip para Android
 
-Páginas do aplicativo **Ei Clip** para Android. Textos provisórios, em revisão.
+Páginas oficiais do aplicativo **Ei Clip** para Android.
 
 - [Política de Privacidade](privacidade/)
 - [Suporte](suporte/)
