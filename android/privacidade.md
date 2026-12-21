@@ -14,7 +14,7 @@ O Ei Clip é desenvolvido e publicado por **Kenidy Wiquerson Pereira dos Santos*
 
 ## 2. Visão geral
 
-O Ei Clip foi projetado para funcionar no próprio aparelho. O aplicativo não exige cadastro nem login, não exibe anúncios, não usa ferramentas de rastreamento ou de análise de terceiros e não envia vídeos, imagens nem dados pessoais ao responsável nem a terceiros. A única exceção possível é o comando de voz, descrito na seção 3, que depende do reconhecedor de fala do próprio Android.
+O Ei Clip foi projetado para funcionar no próprio aparelho. O aplicativo não exige cadastro nem login, não exibe anúncios, não usa ferramentas de rastreamento ou de análise de terceiros e não envia vídeos, imagens nem dados pessoais ao responsável nem a terceiros.
 
 ## 3. Permissões e finalidades
 
@@ -23,7 +23,7 @@ O aplicativo solicita autorização ao sistema e usa cada recurso somente para a
 - **Câmera e microfone:** captar a imagem e o som dos clipes e, quando ativado, ouvir o comando de voz. São usados apenas com o aplicativo aberto, na tela da câmera.
 - **Vídeos e mídia da Galeria:** exibir e reproduzir os clipes salvos no álbum "Ei Clip". Em versões do Android que permitem, você pode autorizar apenas itens selecionados.
 - **Sensores de movimento:** identificar a orientação do aparelho para gravar na posição correta, sem armazenar esses dados.
-- **Comando de voz:** o aplicativo usa o reconhecedor de fala do Android para identificar a palavra de ativação. Quando o aparelho oferece reconhecimento no próprio aparelho, ele é usado primeiro. Nos demais casos, o reconhecedor do sistema, em geral fornecido pelo Google, pode processar o áudio no aparelho ou em servidores do fornecedor, conforme o aparelho e as suas configurações, sob a política de privacidade dele. O Ei Clip solicita o processamento no aparelho, mas não consegue garantir que ele ocorra em todos os casos, e não recebe nem guarda esse áudio. Você pode desligar o comando de voz nos Ajustes do aplicativo.
+- **Comando de voz:** o aplicativo usa o reconhecedor de fala do Android para identificar a palavra de ativação. Esse reconhecedor é um serviço do sistema e funciona conforme o aparelho e as suas configurações, sob a política de privacidade do fornecedor dele. O Ei Clip não recebe nem guarda esse áudio. Você pode desligar o comando de voz nos Ajustes do aplicativo.
 
 Você pode negar ou revogar qualquer autorização nos Ajustes do sistema. Nesse caso, os recursos relacionados podem deixar de funcionar.
 
